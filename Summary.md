@@ -1,0 +1,4 @@
+
+PPanGGOLiN is built as a software suite to analyse groups of genomes potentially belonging to the same taxonomic group (subspecies, species, genus...). It is open source CeCiLL-licensed software implemented in C and python3 and works under Linux and MacOS. It is built to use multiple cores and is able to handle tens of thousands of genomes in a single analysis with (relatively) reasonable CPU and RAM usage.
+
+The software has a minimal one-liner that can be used to generate most of the outputs of PPanGGOLiN without parameter tuning. While it should work fine at the species or subspecies level, it will yield very poor results with more divergent genomes, and working with PPanGGOLiN on such datasets will require parameter tuning.
