@@ -1,5 +1,3 @@
-Table of content
-
 * [Introduction](https://github.com/labgem/PPanGGOLiN/wiki/Introduction)
 * [Installation instructions](https://github.com/labgem/PPanGGOLiN/wiki/Installation)
 * [Basic usage and practical information](https://github.com/labgem/PPanGGOLiN/wiki/Basic-usage-and-practical-information)
@@ -8,3 +6,9 @@ Table of content
     * [U-shaped plot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#u-shaped-plot)
     * [Tile plot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#tile-plot)
     * [Rarefaction curve](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#rarefaction-curve)
+  * [Files](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#files)
+    * [Organisms statistics](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#organisms-statistics)
+    * [pangenomeGraph files](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#pangenomegraph-files)
+    * [gene presence absence](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#gene-presence-absence)
+    * [matrix](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#matrix)
+    * [mean persistent duplication](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#mean-persistent-duplication)
