@@ -134,3 +134,62 @@ It can be generated using the 'write' subcommand as such :
 `ppanggolin write -p pangenome.h5 --stats`
 
 This command will also generate the 'organisms_statistics.tsv' file.
+
+## partitions
+
+Those files will be stored in the 'partitions' directory and will be named after the partition that they represent (like persistent.txt for the persistent partition). In each of those file there will be a list of gene family identifiers that correspond to the gene families belonging to that partition, one family per line, should you need it for your pipelines or during your analysis.
+
+You can generate those files as such :  
+
+` ppanggolin write -p pangenome.h5 --partitions`
+
+## projection
+
+This option writes in a 'projection' directory. There will be a file written in the .tsv file format for every single genome in the pangenome.
+The columns of this file are described in the following table : 
+
+| Column               | Description                                                                                                                    |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| gene                 | the unique identifier of the gene                                                                                              |
+| contig               | the contig that the gene is on                                                                                                 |
+| start                | the start position of the gene                                                                                                 |
+| stop                 | the stop position of the gene                                                                                                  |
+| strand               | The strand that the gene is on                                                                                                 |
+| ori                  | To be completed !                                                                                                              |
+| family               | the family identifier to which the gene belongs to                                                                             |
+| nb_copy_in_org       | The number of copy of the family in the organism (basically, if 1, the gene has no closely related paralogue in that organism) |
+| partition            | the partition to which the gene family of the gene belongs to                                                                  |
+| persistent_neighbors | The number of neighbors classified as 'persistent' in the pangenome graph                                                      |
+| shell_neighbors      | The number of neighbors classified as 'shell' in the pangenome graph                                                           |
+| cloud_neighbors      | The number of neighbors classidied as 'cloud' in the pangenome graph                                                           |
+
+Those files can be generated as such : 
+
+`ppanggolin write -p pangenome.h5 --projection`
+
+## Gene families and genes
+
+You can write a list containing the gene family assigned to every single gene of your pangenome, in a file format extactly like the one provided by [MMseqs2](https://github.com/soedinglab/MMseqs2) through its subcommand 'createtsv'.
+It is basically a two-column file listing the gene family name in the first column, and the gene names in the second.
+
+You can obtain it as such :  
+
+`ppanggolin write -p pangenome.h5 --families_tsv`
+
+## CDS nucleotid sequences
+
+You can get all of the genes nucleotid sequences if you ran your pangenome analysis from .fasta files, or using .gbff/.gbk files. You can get them as such : 
+
+`ppanggolin write -p pangenome.h5 --all_genes`
+
+## Families representative sequences
+
+You can get representative sequences for your gene families, either with nucleotids or with amino acid.
+
+If you want nucleotid sequences : 
+
+`ppanggolin write -p pangenome.h5 --all_gene_families`
+
+If you want amino acid sequences : 
+
+`ppanggolin write -p pangenome.h5 --all_prot_families`
