@@ -4,7 +4,7 @@ PPanGGOLiN provides multiple outputs to describe a pangenome. In this section th
 
 ## U-shaped plot
 
-A U-shaped plot is a figure presenting the number of families per number of organisms such as ![this one](images/Ushaped_plot.html)
+A U-shaped plot is a figure presenting the number of families (y axis) per number of organisms (x axis).
 It is a .html file that can be opened with any browser and with which you can interact, zoom, move around, mouseover to see numbers in more detail, and you can save what you are seeing as a .png image file.
 
 ## tile plot
