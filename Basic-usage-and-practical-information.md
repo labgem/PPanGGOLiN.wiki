@@ -25,3 +25,14 @@ Another [example](https://github.com/labgem/PPanGGOLiN/blob/master/testingDatase
 # Required computing resources
 
 Most of PPanGGOLiN's commands should be run with as many CPUs as you can give them by using the --cpu option as PPanGGOLiN's speed increases relatively well with the number of CPUs. While the 'smallest' pangenomes (up to a few hundred genomes) can be easily analysed on a normal desktop computer, the biggest ones will require a good amount of RAM ( as of writing those lines, 20 656 genomes was the biggest we did and it required over 120 Go of RAM).
+
+# Usage and basic options
+
+As most programs in bioinformatics, you can always specify some utility options.
+
+You can specify the number of CPUs to use (which is recommended ! The default is to use just one) using the option `--cpu`.
+
+You can specify the output file (if not provided, one will be generated) using the option `--output`
+If you work in a strange environment that has no, or little available disk space in the '/tmp' (or equivalent) directory, you can specify a new temporary directory using `--tmp`
+
+And if you want to redo an analysis from scratch and store it in a directory that already exists, you will have to use the `--force` option. Be wary, however, that the data in that directory if named identically as any output file written by ppanggolin will be overwritten.
