@@ -3,4 +3,4 @@
 * [Basic usage and practical information](https://github.com/labgem/PPanGGOLiN/wiki/Basic-usage-and-practical-information)
 * [Output descriptions](https://github.com/labgem/PPanGGOLiN/wiki/Outputs)
   * [Figures](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#figures)
-  * [Files](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#files)
+  * [Flat files](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#files)
