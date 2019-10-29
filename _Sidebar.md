@@ -5,3 +5,4 @@
   * [Figures](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#figures)
     * [U-shaped plot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#u-shaped-plot)
     * [Tile plot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#tile-plot)
+    * [Rarefaction curve](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#rarefaction-curve)
