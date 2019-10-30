@@ -36,6 +36,6 @@ You can specify the number of CPUs to use (which is recommended ! The default is
 
 You can specify the output directory (if not provided, one will be generated) using the option `--output`.
 
-If you work in a strange environment that has no, or little available disk space in the '/tmp' (or equivalent) directory, you can specify a new temporary directory using `--tmp`
+If you work in a strange environment that has no, or little available disk space in the '/tmp' (or your system equivalent, what is stored in TMPDIR) directory, you can specify a new temporary directory using `--tmp`
 
 And if you want to redo an analysis from scratch and store it in a directory that already exists, you will have to use the `--force` option. Be wary, however, that the data in that directory if named identically as any output file written by ppanggolin will be overwritten.
