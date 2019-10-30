@@ -6,6 +6,6 @@
   * [Cluster](https://github.com/labgem/PPanGGOLiN/wiki/PPanGGOLiN---step-by-step-pangenome-analysis#clustering)
   * [Graph](https://github.com/labgem/PPanGGOLiN/wiki/PPanGGOLiN---step-by-step-pangenome-analysis#graph)
   * [Partition](https://github.com/labgem/PPanGGOLiN/wiki/PPanGGOLiN---step-by-step-pangenome-analysis#partition)
-* [Output descriptions](https://github.com/labgem/PPanGGOLiN/wiki/Outputs)
+* [Output](https://github.com/labgem/PPanGGOLiN/wiki/Outputs)
   * [Figures](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#figures)
   * [Flat files](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#files)
