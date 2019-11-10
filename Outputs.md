@@ -88,7 +88,7 @@ They can be manipulated and visualised through a software called [Gephi](https:/
 
 Using Gephi, the layout can be tuned as illustrated below:
 
-![Gephi layout](images/gephi.gif)
+![Gephi layout](https://github.com/labgem/PPanGGOLiN/raw/master/images/gephi.gif)
 
 In the _light.gexf file : 
 The nodes will contain the number of genes belonging to the gene family, the most commun gene name (if you provided annotations), the most common product name(if you provided annotations), the partitions it belongs to, its average and median size in nucleotids, and the number of organisms that have this gene family.
