@@ -86,6 +86,9 @@ We have made two different files representing the same graph because, while the 
 
 They can be manipulated and visualised through a software called [Gephi](https://gephi.org/), with which we have made extensive testings, or potentially any other softwares or libraries that can read gexf files such as [networkx](https://networkx.github.io/documentation/stable/index.html) or [gexf-js](https://github.com/raphv/gexf-js) among others. 
 
+Using Gephi, the layout can be tuned as illustrated below:
+![Gephi layout](images/gephi.gif)
+
 In the _light.gexf file : 
 The nodes will contain the number of genes belonging to the gene family, the most commun gene name (if you provided annotations), the most common product name(if you provided annotations), the partitions it belongs to, its average and median size in nucleotids, and the number of organisms that have this gene family.
 
