@@ -90,8 +90,7 @@ Using Gephi, the layout can be tuned as illustrated below:
 
 ![Gephi layout](https://github.com/labgem/PPanGGOLiN/raw/master/images/gephi.gif)
 
-We advise the Gephi Force Atlas 2 algorithm to compute the graph layout with stronger gravity and scale 4000 but don't hesitate to 
-tinker the layout parameters.
+We advise the Gephi "Force Atlas 2" algorithm to compute the graph layout with "Stronger Gravity: on" and "scaling: 4000" but don't hesitate to tinker the layout parameters.
 
 In the _light.gexf file : 
 The nodes will contain the number of genes belonging to the gene family, the most commun gene name (if you provided annotations), the most common product name(if you provided annotations), the partitions it belongs to, its average and median size in nucleotids, and the number of organisms that have this gene family.
