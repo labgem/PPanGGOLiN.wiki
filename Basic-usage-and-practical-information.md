@@ -18,7 +18,7 @@ The file ORGANISMS_FASTA_LIST is a tsv-separated file with the following organis
 
 An [example](https://github.com/labgem/PPanGGOLiN/blob/master/testingDataset/organisms.fasta.list) with 50 *Chlamydia trachomatis* genomes can be found in the testingDataset/ directory.
 
-You can also give PPanGGOLiN your own annotations using .gff or .gbff/.gbk files instead of .fasta files, such as the ones provided by prokka using the following command :
+You can also give PPanGGOLiN your own annotations using .gff or .gbff/.gbk files instead of .fasta files as long as they include the genomic dna sequences, such as the ones provided by prokka using the following command :
 
 `ppanggolin workflow --anno ORGANISMS_ANNOTATION_LIST`
 
