@@ -24,9 +24,17 @@ You can also give PPanGGOLiN your own annotations using .gff or .gbff/.gbk files
 
 Another [example](https://github.com/labgem/PPanGGOLiN/blob/master/testingDataset/organisms.gbff.list) of such a file can be found in the testingDataset/ directory.
 
+# The 'panrgp' subcommand 
+
+This command works exactly like 'workflow'. The difference is that it will run more analysis related to [Regions of Genome Plasticity](https://github.com/labgem/PPanGGOLiN/wiki/Regions-of-Genome-Plasticity).
+
 # Required computing resources
 
-Most of PPanGGOLiN's commands should be run with as many CPUs as you can give them by using the --cpu option as PPanGGOLiN's speed increases relatively well with the number of CPUs. While the 'smallest' pangenomes (up to a few hundred genomes) can be easily analysed on a normal desktop computer, the biggest ones will require a good amount of RAM ( as of writing those lines, 20 656 genomes was the biggest we did and it required over 120 Go of RAM).
+Most of PPanGGOLiN's commands should be run with as many CPUs as you can give them by using the --cpu option as PPanGGOLiN's speed increases relatively well with the number of CPUs. While the 'smallest' pangenomes (up to a few hundred genomes) can be easily analyzed on a normal desktop computer, the biggest ones will require a good amount of RAM.
+For example, 40 strains of _E. coli_ were analyzed in 3 minutes using 1.2Go of RAM using 16 threads. 1000 strains were analyzed in 45 minutes with 14 Go of RAM using 16 threads, and as of writing those lines, 20 656 genomes was the biggest pangenome we did and it required about a day and 120 Go of RAM.
+The following graphic can give you an idea of the time it takes for a pangenome analysis given the number of genomes in input:
+
+![runtime](https://github.com/labgem/PPanGGOLiN/blob/master/images/runtimes.png)
 
 # Usage and basic options
 
