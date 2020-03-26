@@ -4,7 +4,8 @@ The recommended way of installing PPanGGOLiN is to do it using conda.To use it y
 
 `conda config --add channels defaults ;
 conda config --add channels bioconda ;
-conda config --add channels conda-forge`
+conda config --add channels conda-forge ;
+conda config --add channels r`
 
 Then you can just run : 
 
