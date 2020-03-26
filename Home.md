@@ -26,3 +26,6 @@
     * [gene families](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#gene-families-and-genes)
     * [CDS sequences](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#cds-nucleotid-sequences)
     * [gene family sequences](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#families-representative-sequences)
+    * [plastic regions](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#plastic-regions)
+    * [spots](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#spots)
+    * [summarize spots](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#summarize-spots)
