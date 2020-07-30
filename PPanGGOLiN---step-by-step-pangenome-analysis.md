@@ -54,9 +54,13 @@ It adds a step to the clustering described previously. It will compare all of th
 
 After that, we build a similarity graph where the edges are the hits given by the comparison. Then we iter on all nodes and compare them to their neighbors. If the neighbor of a node is more numerous and longer than the studied node, that node (and all the genes associated) is associated with the neighbor. The genes associated with the node are defined as 'fragments' of the gene family represented by the neighboring node.
 
-You can use this pipeline by using the following command : 
+You can use this pipeline by using the following command for versions 1.1.88 and under: 
 
 `ppanggolin cluster -p pangenome.h5 --defrag`
+
+Starting from 1.1.89 and on, this strategy has become the default behavior of PPanGGOLiN. To avoid using it, you can run the following:
+
+`ppanggolin cluster -p pangenome.h5 --no_defrag`
 
 In any case and whichever pipeline you use, in the end, the protein families will be saved in the 'pangenome.h5' given as input.
 
