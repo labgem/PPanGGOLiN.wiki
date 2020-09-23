@@ -116,7 +116,8 @@ The json can be generated using the 'write' subcommand as such :
 
 ## gene presence absence
 
-This file is basically a presence absence matrix. The columns are the genomes used to build the pangenome, the lines are the gene families. There is a 1 if the gene family is present in a genome, and 0 otherwise. It follows the exact same format than the 'gene_presence_absence.Rtab' file that you get from the pangenome analysis software [roary](https://sanger-pathogens.github.io/Roary/)
+This file is basically a presence absence matrix. The columns are the genomes used to build the pangenome, the lines are the gene families. The identifier of the gene family is the gene identifier chosen as a representative.
+ There is a 1 if the gene family is present in a genome, and 0 otherwise. It follows the exact same format than the 'gene_presence_absence.Rtab' file that you get from the pangenome analysis software [roary](https://sanger-pathogens.github.io/Roary/)
 
 It can be generated using the 'write' subcommand as such : 
 
