@@ -34,7 +34,7 @@ If you provided .fasta files or annotation files with gene sequences in them, cl
 
 `ppanggolin cluster -p pangenome.h5`
 
-PPanGGOLiN will call [MMseqs2](https://github.com/soedinglab/MMseqs2) to run the clustering on all the gene sequences using their greedy set cover algorithm for the clustering step. You can tune its parameters using `--identity`(default 0.8) and `--coverage`(default 0.8). Both proteins have to be covered by at least the proportion indicated by --coverage.
+PPanGGOLiN will call [MMseqs2](https://github.com/soedinglab/MMseqs2) to run the clustering on all the protein sequences by searching for connected components for the clustering step. You can tune its parameters using `--identity`(default 0.8) and `--coverage`(default 0.8). You can use other clustering algorithms of MMseqs by using --mode (default 1). Both protein sequences have to be covered by at least the proportion indicated by --coverage.
 
 ## Providing your gene families
 
@@ -44,15 +44,15 @@ You can do that through the command line :
 
 `ppanggolin cluster -p pangenome.h5 --clusters MY_CLUSTERS_FILE`
 
-There are other options that you can use to tune your clustering. Most of them are self-explanatory. The only tricky option is the 'defragmentation' option. 
+There are other options that you can use to tune your clustering. Most of them are self-explanatory. The only tricky option is the '--no-defrag' option. 
 
 ## Defragmentation
 
-We noticed that most of the cloud genes in the pangenome are fragments of 'shell' or 'persistent' genes and so not informative on the pangenome's diversity. To reduce the number of gene families and reduce the computational load, you can use this option.
+We noticed that most of the cloud genes in the pangenome are fragments of 'shell' or 'persistent' genes and so not informative on the pangenome's diversity. We added an additional workflow to reduce the number of gene families and reduce the computational load by trying to associate fragments to their original gene families.
 
-It adds a step to the clustering described previously. It will compare all of the gene family's representative sequences using the same identity threshold as the first step. It will also use the same coverage threshold but only the smallest of both proteins have to be covered by at least the value indicated by '--coverage'.
+It adds a step to the clustering described previously. It will compare all of the gene families representative protein sequences using the same identity threshold as the first step. It will also use the same coverage threshold but only the smallest of both protein sequences have to be covered by at least the value indicated by '--coverage'.
 
-After that, we build a similarity graph where the edges are the hits given by the comparison. Then we iter on all nodes and compare them to their neighbors. If the neighbor of a node is more numerous and longer than the studied node, that node (and all the genes associated) is associated with the neighbor. The genes associated with the node are defined as 'fragments' of the gene family represented by the neighboring node.
+After that, we build a similarity graph where the edges are the hits given by the comparison, and the nodes are the original gene families. Then we iter on all nodes and compare them to their neighbors. If the neighbor of a node is more numerous (has more members in the cluster it represents) and its representative sequence is longer, that node (and all the genes associated) is associated with the neighbor. The genes associated with this node are defined as 'fragments' of the gene family represented by the longer and more numerous neighboring node.
 
 You can use this pipeline by using the following command for versions 1.1.88 and under: 
 
@@ -62,7 +62,7 @@ Starting from 1.1.89 and on, this strategy has become the default behavior of PP
 
 `ppanggolin cluster -p pangenome.h5 --no_defrag`
 
-In any case and whichever pipeline you use, in the end, the protein families will be saved in the 'pangenome.h5' given as input.
+In any case and whichever pipeline you use, in the end, the gene families will be saved in the 'pangenome.h5' given as input.
 
 # Graph
 
