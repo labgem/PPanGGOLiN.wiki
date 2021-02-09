@@ -10,5 +10,6 @@
   * [RGP](https://github.com/labgem/PPanGGOLiN/wiki/Regions-of-Genome-Plasticity#rgp)
   * [Spots of insertion](https://github.com/labgem/PPanGGOLiN/wiki/Regions-of-Genome-Plasticity#spots-of-insertion)
 * [Output](https://github.com/labgem/PPanGGOLiN/wiki/Outputs)
-  * [Figures](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#figures)
-  * [Flat files](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#files)
+  * [Draw](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#draw)
+  * [Write](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#write)
+  * [Info](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#info)
