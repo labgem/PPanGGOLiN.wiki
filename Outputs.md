@@ -6,7 +6,7 @@ In this section, each parts will describe a possible output of PPanGGOLiN, and w
 
 When using the same subcommand (like 'write' or 'draw' that can help you generate multiple file each), you can provide multiple options to write all of the file formats that you desire at once.
 
-# Figures
+# Draw
 
 ## U-shaped plot
 
@@ -45,7 +45,7 @@ It can be generated using the 'rarefaction' subcommand, which is dedicated to dr
 
 A lot of options can be used with this subcommand to tune your rarefaction curves, they will all be described in another part of this wiki.
 
-# Files
+# Write
 ## Organisms statistics
 
 The organisms_statistics.tsv file is a tab-separated file describing the content of each of the genome used for building the pangenome. It might be useful when working with fragmented data such as MAGs or if you suspect some of your genomes to be chimeric, or to not belong to your taxonomic group (as those genomes will be outliers regarding to the numbers in this file).
@@ -239,3 +239,41 @@ This is a tsv file that will associate each spot with multiple metrics that can 
 |stdev_nb_genes| the standard deviation of the number of genes in the spot|
 |max_nb_genes| the longest RGP in number of genes of the spot|
 |min_nb_genes| the shortest RGP in number of genes of the spot|
+
+# Fasta
+Available from 1.1.98 and on.
+Work in progress.
+
+# Info
+
+When computing a pangenome, all of the information about it is saved in the .h5 file, notably parameters used at each step and metrics about the pangenome. You can easily retrieve those informations using the 'info' module.
+
+This command prints information on stdout, and does not write any file.
+
+## Content
+
+This option indicates the following metrics about your pangenome, if they have been computed:
+* The total number of genes
+* The number of genomes
+* The number of gene families
+* The number of edges in the pangenome graph
+* The number of persistent genes, with the minimal, maximal, sd and mean presence thresholds of the families in this partition
+* The number of shell genes, with the minimal, maximal, sd and mean presence thresholds of the families in this partition
+* The number of cloud genes, with the minimal, maximal, sd and mean presence thresholds of the families in this partition
+* The number of partitions
+
+Additionally, if you have used the 'panrgp' workflow, or the 'rgp' and 'spot' modules, you will have the following metrics:
+* The number of RGPs (Regions of Genomic Plasticity)
+* The number of spots of insertion
+
+It is used as such:
+` ppanggolin info -p pangenome.h5 --content` 
+
+## Parameters
+
+This option indicates, for each steps of the analysis, the PPanGGOLiN parameters that were used and the source of the data if appropriate.
+
+It is used as such:
+
+`ppanggolin info -p pangenome.h5 --parameters`
+
