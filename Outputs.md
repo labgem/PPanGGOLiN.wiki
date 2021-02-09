@@ -189,6 +189,8 @@ You can get all of the genes nucleotid sequences if you ran your pangenome analy
 
 `ppanggolin write -p pangenome.h5 --all_genes`
 
+This option is not available anymore from 1.1.98 and on. The command `ppanggolin fasta` should be used instead (see [Fasta](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#fasta) )
+
 ## Families representative sequences
 
 You can get representative sequences for your gene families, either with nucleotids or with amino acid.
@@ -200,6 +202,8 @@ If you want nucleotid sequences :
 If you want amino acid sequences : 
 
 `ppanggolin write -p pangenome.h5 --all_prot_families`
+
+Those options are not available anymore from 1.1.98 and on. The command `ppanggolin fasta` should be used instead (see [Fasta](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#fasta) )
 
 ## Plastic regions
 
