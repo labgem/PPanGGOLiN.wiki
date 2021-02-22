@@ -13,4 +13,5 @@
   * [Draw](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#draw)
   * [Write](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#write)
   * [Fasta](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#fasta)
+  * [MSA](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#MSA)
   * [Info](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#info)
