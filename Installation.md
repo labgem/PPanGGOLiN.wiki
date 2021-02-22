@@ -2,14 +2,23 @@
 
 The recommended way of installing PPanGGOLiN is to do it using conda.To use it you need to add the conda channels that store the dependencies as such :
 
-`conda config --add channels defaults ;
+```
+conda config --add channels defaults ;
 conda config --add channels bioconda ;
 conda config --add channels conda-forge ;
-conda config --add channels r`
+conda config --add channels r
+```
 
 Then you can just run : 
 
 `conda install -c bioconda ppanggolin`
+
+You can also use mamba, which is much quicker and sometimes help solving conflicting dependencies:
+
+```
+conda install mamba
+mamba install -c bioconda ppanggolin
+```
 
 If you have troubles or if conda tells you something about conflicting dependencies, I recommend you install PPanGGOLiN on a separate conda environment as PPanGGOLiN has quite a few dependencies and their versions can be conflicting with other bioinformatics software.
 
