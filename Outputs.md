@@ -164,7 +164,7 @@ The columns of this file are described in the following table :
 | strand               | The strand that the gene is on                                                                                                 |
 | ori                  | Will be T if the gene name is dnaA                                                                                                              |
 | family               | the family identifier to which the gene belongs to                                                                             |
-| nb_copy_in_org       | The number of copy of the family in the organism (basically, if 1, the gene has no closely related paralogue in that organism) |
+| nb_copy_in_org       | The number of copy of the family in the organism (basically, if 1, the gene has no closely related paralog in that organism) |
 | partition            | the partition to which the gene family of the gene belongs to                                                                  |
 | persistent_neighbors | The number of neighbors classified as 'persistent' in the pangenome graph                                                      |
 | shell_neighbors      | The number of neighbors classified as 'shell' in the pangenome graph                                                           |
