@@ -38,13 +38,15 @@ PPanGGOLiN will call [MMseqs2](https://github.com/soedinglab/MMseqs2) to run the
 
 ## Providing your gene families
 
-If you do not want to use MMseqs2 and provide your clusters (or gene families) you can do so only if you provided the annotations in the first step. You will need to provide a .tsv file listing, in the first column the gene family names, and in the second column the gene ID that is used in the annotation files.
+If you do not want to use MMseqs2 and provide your clusters (or gene families) you can do so only if you provided the annotations in the first step. You will need to provide a .tsv file. The first column indicates the cluster id, and the second column indicates a unique gene id that is used in the annotation files. There is a single gene id per line.
 
 You can do that through the command line : 
 
 `ppanggolin cluster -p pangenome.h5 --clusters MY_CLUSTERS_FILE`
 
-There are other options that you can use to tune your clustering. Most of them are self-explanatory. The only tricky option is the '--no-defrag' option. 
+An example of what MY_CLUSTERS_FILE should look like is provided [here](https://github.com/labgem/PPanGGOLiN/blob/master/testingDataset/clusters.tsv)
+
+There are other options that you can use to tune your clustering. Most of them should be self-explanatory. If not, do not hesitate to write an [issue](https://github.com/labgem/PPanGGOLiN/issues). The only tricky option is the '--no-defrag' option. 
 
 ## Defragmentation
 
