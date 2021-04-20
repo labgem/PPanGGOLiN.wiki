@@ -43,7 +43,17 @@ It can be generated using the 'rarefaction' subcommand, which is dedicated to dr
 
 `ppanggolin rarefaction -p pangenome.h5`
 
-A lot of options can be used with this subcommand to tune your rarefaction curves, they will all be described in another part of this wiki.
+A lot of options can be used with this subcommand to tune your rarefaction curves, most of them are the same as with the `partition` workflow.
+The following 3 are related to the rarefaction alone:
+
+- `--depth` defines the number of sampling for each number of organism (default 30)
+- `--min` defines the minimal number of organisms in a sample (default 1)
+- `--max` defines the maximal number of organisms in a sample (default 100)
+
+So for example the following command:
+`ppanggolin rarefaction -p pangenome.h5 --min 5 --max 50 --depth 30`
+
+Will draw a rarefaction curve with sample sizes between 5 and 50 (between 5 and 50 genomes will be used), and with 30 samples at each point (so 30 samples of 5 genomes, 30 samples or 6 genomes ... up to 50 genomes).
 
 # Write
 ## Organisms statistics
