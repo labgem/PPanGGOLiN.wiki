@@ -13,7 +13,7 @@
   * [Draw](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#draw)
     * [Ushaped plot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#u-shaped-plot)
     * [Tile plot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#tile-plot)
-  * [Rarefaction](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#rarefaction-curve)
+  * [Rarefaction](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#rarefaction)
   * [drawspot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#draw)
   * [Write](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#write)
     * [organisms statistics](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#organisms-statistics)
