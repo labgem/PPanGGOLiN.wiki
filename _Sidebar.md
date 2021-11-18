@@ -11,6 +11,7 @@
   * [Spots of insertion](https://github.com/labgem/PPanGGOLiN/wiki/Regions-of-Genome-Plasticity#spots-of-insertion)
 * [Output](https://github.com/labgem/PPanGGOLiN/wiki/Outputs)
   * [Draw](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#draw)
+  * [rarefaction](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#rarefaction-curve)
   * [Drawspot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#drawspot)
   * [Write](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#write)
   * [Fasta](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#fasta)
