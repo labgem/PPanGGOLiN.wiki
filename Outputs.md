@@ -33,7 +33,7 @@ and if you do not want the 'cloud' gene families as it is a lot of data and can 
 
 `ppanggolin draw -p pangenome.h5 --tile_plot --nocloud`
 
-## Rarefaction curve
+# Rarefaction
 
 This figure is not drawn by default in the 'workflow' subcommand as it requires a lot of computations. It represents the evolution of the number of gene families for each partition as you add more genomes to the pangenome. It has been used a lot in the literature as an indicator of the diversity that you are missing with your dataset on your taxonomic group. The idea is that if at some point when you keep adding genomes to your pangenome you do not add any more gene families, you might have access to your entire taxonomic group's diversity. On the contrary if you are still adding a lot of genes you may be still missing a lot of gene families. 
 
@@ -54,6 +54,24 @@ So for example the following command:
 `ppanggolin rarefaction -p pangenome.h5 --min 5 --max 50 --depth 30`
 
 Will draw a rarefaction curve with sample sizes between 5 and 50 (between 5 and 50 genomes will be used), and with 30 samples at each point (so 30 samples of 5 genomes, 30 samples or 6 genomes ... up to 50 genomes).
+
+# drawspot
+
+For versions 1.2.30 and above, the 'drawspot' command draws specific spots of interest, whose ID are provided, or all the spots if you wish.
+It will also write a gexf file, which corresponds to the gene families and their organization within the spots. It is basically a subgraph of the pangenome, consisting of the spot itself.
+The command can be used as such:
+
+`ppanggolin drawspot -p pangenome.h5 --spots all` will draw an interactive .html figure and a gexf file for all the spots.
+
+If you are interested in only a single spot, you can use its identifier to draw it, as such:
+
+`ppanggolin drawspot -p pangenome.h5 --spots spot_34` for spot_34, for example.
+
+The interactive figures that are drawn look like this:
+
+![interactive figure](https://github.com/labgem/PPanGGOLiN/raw/master/images/drawspot_example.png)
+
+They can be edited using the sliders and the radio buttons, to change various graphical parameters, and then the plot itself can be saved using the save button on the right of the screen, if need be.
 
 # Write
 ## Organisms statistics
