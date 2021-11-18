@@ -72,6 +72,7 @@ The interactive figures that are drawn look like this:
 ![interactive figure](https://github.com/labgem/PPanGGOLiN/raw/master/images/drawspot_example.png)
 
 They can be edited using the sliders and the radio buttons, to change various graphical parameters, and then the plot itself can be saved using the save button on the right of the screen, if need be.
+For the gexf file, you can see how to visualize it in the section about the [pangenome gexf](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#gexf-and-light-gexf).
 
 # Write
 ## Organisms statistics
