@@ -9,6 +9,7 @@
 * [Regions of Genome Plasticity](https://github.com/labgem/PPanGGOLiN/wiki/Regions-of-Genome-Plasticity)
   * [RGP](https://github.com/labgem/PPanGGOLiN/wiki/Regions-of-Genome-Plasticity#rgp)
   * [Spots of insertion](https://github.com/labgem/PPanGGOLiN/wiki/Regions-of-Genome-Plasticity#spots-of-insertion)
+* [Conserved modules](https://github.com/labgem/PPanGGOLiN/wiki/Conserved-modules)
 * [Output](https://github.com/labgem/PPanGGOLiN/wiki/Outputs)
   * [Draw](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#draw)
     * [Ushaped plot](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#u-shaped-plot)
