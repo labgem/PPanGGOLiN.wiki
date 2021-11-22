@@ -262,7 +262,8 @@ It is written with the following command:
 |max_nb_genes| the longest RGP in number of genes of the spot|
 |min_nb_genes| the shortest RGP in number of genes of the spot|
 
-## Functional modules
+## Modules
+### Functional modules
 This .tsv file lists the modules and the gene families that belong to them. It lists one family per line, and there are multiple line for each module.
 It is written along with other files with the following command:
 `ppanggolin write -p pangenome.h5 --modules`
@@ -273,7 +274,7 @@ It follows the following format:
 |module_id| The module identifier|
 |family_id| the family identifier|
 
-## Modules in organisms
+### Modules in organisms
 This .tsv file lists for each organism the modules that are present and how complete they are. Since there are some variability that are allowed in the module predictions, occasionnally some modules can be incomplete in some of the organisms where they are found.
 This file is written along with other files with the following command:
 `ppanggolin write -p pangenome.h5 --modules`
@@ -285,7 +286,7 @@ And it follows the following format:
 |organism| the organism which has the indicated module|
 |completion| a value between 0.0 and 1.0 which indicates how complete (in terms of gene family) the module is in the given organism|
 
-## modules summary
+### modules summary
 This .tsv file lists a few characteristics for each detected module. There is one line for each module.
 The file is written along with other files with the following command:
 `ppanggolin write -p pangenome.h5 --modules`
