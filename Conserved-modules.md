@@ -13,10 +13,12 @@ The command can be used simply as such:
 
 `ppanggolin module -p pangenome.h5`
 
-This will predict modules and store the results in the HDF5 file. If you which to have descriptive tsv files, you can use:
+This will predict modules and store the results in the HDF5 file. If you wish to have descriptive tsv files, whose format is detailed [here](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#functional-modules), you can use:
 
 `ppanggolin write -p pangenome.h5 --modules --output MYOUTPUTDIR`.
 
 If your pangenome has spots of insertion that were predicted using the `spot` command (or the `panrgp` or `all` commands), you can also list the associations between the predicted spots and the predicted modules as such:
 
 `ppanggolin write -p pangenome.h5 --spot_modules --output MYOUTPUTDIR`
+
+The format of each file is given [here](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#spot-modules)
