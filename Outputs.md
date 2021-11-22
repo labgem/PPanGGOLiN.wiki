@@ -213,31 +213,12 @@ You can obtain it as such :
 
 `ppanggolin write -p pangenome.h5 --families_tsv`
 
-## CDS nucleotid sequences
-
-You can get all of the genes nucleotid sequences if you ran your pangenome analysis from .fasta files, or using .gbff/.gbk files. You can get them as such : 
-
-`ppanggolin write -p pangenome.h5 --all_genes`
-
-This option is not available anymore from 1.1.98 and on. The command `ppanggolin fasta` should be used instead (see [Fasta](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#fasta) )
-
-## Families representative sequences
-
-You can get representative sequences for your gene families, either with nucleotids or with amino acid.
-
-If you want nucleotid sequences : 
-
-`ppanggolin write -p pangenome.h5 --all_gene_families`
-
-If you want amino acid sequences : 
-
-`ppanggolin write -p pangenome.h5 --all_prot_families`
-
-Those options are not available anymore from 1.1.98 and on. The command `ppanggolin fasta` should be used instead (see [Fasta](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#fasta) )
-
 ## Plastic regions
 
 This file is a tsv file that lists all of the detected Regions of Genome Plasticity. This requires to have run the RGP detection analysis by either using the `panrgp` command or the `rgp` command.
+
+It can be written with the following command:
+`ppanggolin write -p pangenome.h5 --regions`
 
 The file has the following format :
 
@@ -254,6 +235,10 @@ The file has the following format :
 ## Spots
 
 This is a tsv file with two column. It links the spots of 'summarize_spots' with the RGPs of 'plastic_regions'.
+
+It is written with the following command:
+`ppanggolin write -p pangenome.h5 --spots`
+
 |column|description|
 |------|------------|
 |spot_id| The spot identifier (found in the 'spot' column of 'summarize_spots')|
@@ -262,6 +247,9 @@ This is a tsv file with two column. It links the spots of 'summarize_spots' with
 ## Summarize spots
 
 This is a tsv file that will associate each spot with multiple metrics that can indicate the dynamic of the spot.
+
+It is written with the following command:
+`ppanggolin write -p pangenome.h5 --spots`
 
 |column| description|
 |-------|------------|
@@ -273,6 +261,66 @@ This is a tsv file that will associate each spot with multiple metrics that can 
 |stdev_nb_genes| the standard deviation of the number of genes in the spot|
 |max_nb_genes| the longest RGP in number of genes of the spot|
 |min_nb_genes| the shortest RGP in number of genes of the spot|
+
+## Functional modules
+This .tsv file lists the modules and the gene families that belong to them. It lists one family per line, and there are multiple line for each module.
+It is written along with other files with the following command:
+`ppanggolin write -p pangenome.h5 --modules`
+
+It follows the following format:
+|column|description|
+|------|------------|
+|module_id| The module identifier|
+|family_id| the family identifier|
+
+## Modules in organisms
+This .tsv file lists for each organism the modules that are present and how complete they are. Since there are some variability that are allowed in the module predictions, occasionnally some modules can be incomplete in some of the organisms where they are found.
+This file is written along with other files with the following command:
+`ppanggolin write -p pangenome.h5 --modules`
+
+And it follows the following format:
+|column|description|
+|------|------------|
+|module_id| The module identifier|
+|organism| the organism which has the indicated module|
+|completion| a value between 0.0 and 1.0 which indicates how complete (in terms of gene family) the module is in the given organism|
+
+## modules summary
+This .tsv file lists a few characteristics for each detected module. There is one line for each module.
+The file is written along with other files with the following command:
+`ppanggolin write -p pangenome.h5 --modules`
+
+And it follows the following format:
+|column|description|
+|------|------------|
+|module_id| The module identifier|
+|nb_families| The number of families which are included in the module The families themselves are listed in the 'functional_modules.tsv' file.|
+|nb_organisms|The number of organisms in which the module is found. Those organisms are listed in the 'modules_in_organisms.tsv' file.|
+|partition| The average partition of the families in the module.|
+|mean_number_of_occurrence| the mean number of time a module is present in each organism. The expected value is around one, but it can be more if it is a module often repeated in the genomes (like a phage).|
+
+## spot modules
+This command is available only if both modules and spots have been computed for your pangenome (see the command `all`, or the commands `spot` and `module` for that).
+It indicates which modules are present in which spot and in which RGP.
+The files are written with the following command:
+```ppanggolin write -p pangenome.h5 --spot_modules```
+The format of the 'modules_spots.tsv' file is the following:
+
+|column|description|
+|------|------------|
+|module_id| The module identifier|
+|spot_id| the spot identifier|
+
+The file 'modules_RGP_lists.tsv' lists RGPs that have the same modules. Those RGPs can have different gene families, however they will not have any other module than those that are indicated. The format of the 'modules_RGP_lists.tsv' is the following:
+
+|column|description|
+|------|------------|
+|representative_RGP| an RGP deemed representative for the group, and serving as a 'group of rgp id'(randomly picked)|
+|nb_spots| The number of spots in which we see the RGPs which have the modules listed afterwards|
+|mod_list| a list of the modules that are in the indicated RGPs|
+|RGP_list| a list of RGP that include exactly the modules listed previously|
+
+This information can also be visualized through figures that can be drawn with `ppanggolin draw --spots` (see [Spot plots](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#spot-plots), and which can display modules.
 
 # Fasta
 This command is available from 1.1.98 and on.
