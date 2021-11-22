@@ -34,7 +34,7 @@ and if you do not want the 'cloud' gene families as it is a lot of data and can 
 `ppanggolin draw -p pangenome.h5 --tile_plot --nocloud`
 
 
-## Spots
+## Spot plots
 
 For versions 1.2.30 and above, the 'draw' command can draw specific spots of interest, whose ID are provided, or all the spots if you wish.
 It will also write a gexf file, which corresponds to the gene families and their organization within the spots. It is basically a subgraph of the pangenome, consisting of the spot itself.
