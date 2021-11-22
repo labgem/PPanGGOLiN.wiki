@@ -29,6 +29,8 @@
     * [plastic regions](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#plastic-regions)
     * [spots](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#spots)
     * [summarize spots](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#summarize-spots)
+    * [Modules](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#modules)
+    * [Spot modules](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#spot-modules)
   * [Fasta](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#fasta)
     * [Genes](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#Genes)
     * [Protein families](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#protein-families)
