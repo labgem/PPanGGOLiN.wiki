@@ -26,7 +26,7 @@ This will search the common connected components in the computed pangenome and e
 
 In this case, you can give a pangenome without gene families representatives sequences. This option is compatible with a pangenome computed with an external clustering (see [cluster](https://github.com/labgem/PPanGGOLiN/wiki/PPanGGOLiN---step-by-step-pangenome-analysis#clustering) subcommand).
 
-### Details options
+## Details options
 | option           	| Description                                                                                                                                                                                                       	|
 |------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | --no_defrag      	| Do not the defragmentation step, to align sequences with MMseqs2                                                                                                                                                   	|
