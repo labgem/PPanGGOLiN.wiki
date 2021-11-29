@@ -1,10 +1,10 @@
-From version 1.2.0, it is possible to search genomic context in a pangenome graph using PPanGGOLiN. A genomic context corresponds to a group of genes/proteins with a functional interest, often found together in the genomes. They are detected by extracting a subgraph obtained by filtering edges connecting the sequences of interest in the pangenome.
+From version 1.2.45, it is possible to search genomic context in a pangenome graph using PPanGGOLiN. A genomic context corresponds to a group of genes/proteins with a functional interest, often found together in the genomes. They are detected by extracting a subgraph obtained by filtering edges connecting the sequences of interest in the pangenome.
 
 The analysis can be run on your formerly computed pangenomes and one or more genomic context. 
 
 # Context
 
-To search your genomic context of interest, there are two possibilities. You can search directly with genes/proteins sequences in a fasta file or use a list of the gene's family ID. The both possibilities can be run in the same subcommand `context` and all the option is for tuning the parameters for the analysis.
+To search your genomic context of interest, there are two possibilities. You can search directly with genes/proteins sequences in a fasta file or use a list of the gene family ID. The both possibilities can be run in the same subcommand `context` and all the option is for tuning the parameters for the analysis.
 
 ## Search Genomic context with sequences
 
@@ -14,7 +14,7 @@ The first possibility to search your genomic context, you can use a fasta file w
 
 This will search the genomic context in the computed pangenome and export the result in a tsv file.
 
-To use this subcommand, be sure that your pangenome have gene families' representatives sequences associated to it.
+To use this subcommand, be sure that your pangenome have gene families representatives sequences associated to it.
 
 ## Search with gene family ID.
 
@@ -25,6 +25,19 @@ The second possibility is to give a list of gene families ID used to compute the
 This will search the common connected components in the computed pangenome and export the result in a tsv file.
 
 In this case, you can give a pangenome without gene families representatives sequences. This option is compatible with a pangenome computed with an external clustering (see [cluster](https://github.com/labgem/PPanGGOLiN/wiki/PPanGGOLiN---step-by-step-pangenome-analysis#clustering) subcommand).
+
+## Output format
+
+In case of you are using families ID, you will only have for outputting the `gene_context.tsv` file. In the other case, you use sequences, you will have another output file to report the alignment between sequences and pangenome families (see detail in align subcommand).
+
+There are 4 columns in `gene_context.tsv`. 
+
+1. **geneContext ID**: identifier of the found context. It is incredementially generated, beginning with 1
+2. **Gene family name**: Identifier of the gene family, from the pangenome, correspond to the found context
+3. **Sequence ID**: Identifier of the searched sequence in the pangenome
+4. **Nb Genomes**: Number of genomes where the genomic context is found
+
+In **sequence Id**, it is possible to find a NA value. This case, correspond to another gene family found in the context.
 
 ## Details options
 | option           	| Description                                                                                                                                                                                                       	|
