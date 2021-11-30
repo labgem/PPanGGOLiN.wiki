@@ -40,10 +40,10 @@ There are 4 columns in `gene_context.tsv`.
 In **sequence Id**, it is possible to find a NA value. This case, correspond to another gene family found in the context.
 
 ## Detailed options
-| option           	| Description |
-|----------------------------|------------------------------------------------------------------|
-| --no_defrag      	| Do not use the defragmentation step, to align sequences with MMseqs2 |
-| --identity       	| Minimum identity percentage threshold |
-| --coverage       	| Minimum coverage percentage threshold |
-| -t, --transitive 	| Size of the transitive closure used to build the graph. This indicates the number of non-related genes allowed in-between two related genes. Increasing it will improve precision but lower sensitivity a little. |
-| -s, --jaccard    	| Minimum jaccard similarity used to filter edges between gene families. Increasing it will improve precision but lower sensitivity a lot. |
+| option | Description |
+|-----------------------------|---------------------------------------------------------------------------|
+| --no_defrag | Do not use the defragmentation step, to align sequences with MMseqs2 |
+| --identity | Minimum identity percentage threshold |
+| --coverage | Minimum coverage percentage threshold |
+| -t, --transitive| Size of the transitive closure used to build the graph. This indicates the number of non-related genes allowed in-between two related genes. Increasing it will improve precision but lower sensitivity a little. |
+| -s, --jaccard| Minimum jaccard similarity used to filter edges between gene families. Increasing it will improve precision but lower sensitivity a lot. |
