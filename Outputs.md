@@ -428,9 +428,13 @@ This option indicates the following metrics about your pangenome, if they have b
 * The number of cloud genes, with the minimal, maximal, sd and mean presence thresholds of the families in this partition
 * The number of partitions
 
-Additionally, if you have used the 'panrgp' workflow, or the 'rgp' and 'spot' modules, you will have the following metrics:
+Additionally, if you have predicted RGPs and spots (with the subcommands 'panrgp', 'rgp' and 'spot', or 'all'), you will have the following metrics:
 * The number of RGPs (Regions of Genomic Plasticity)
 * The number of spots of insertion
+
+Additionally, if you have predicted modules (with the subcommands 'panmodule', 'module' or 'all'):
+* The number of modules
+* The number of gene families in modules
 
 It is used as such:
 ` ppanggolin info -p pangenome.h5 --content` 
