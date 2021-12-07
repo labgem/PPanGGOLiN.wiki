@@ -7,7 +7,7 @@ The analysis can also be run directly on your formerly computed pangenomes with 
 # Module
 
 Once partitions have been computed, you can predict conserved modules. All of the options of the `module` subcommand are for tuning the parameters for the analysis.
-Details about each parameter and what they do will be available in the related article, which should be out soon-ish.
+Details about each parameter and what they do is available in the related [preprint](https://www.biorxiv.org/content/10.1101/2021.12.06.471380v1).
 
 The command can be used simply as such:
 
