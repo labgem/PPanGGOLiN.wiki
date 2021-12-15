@@ -36,6 +36,7 @@ There are 4 columns in `gene_context.tsv`.
 2. **Gene family name**: Identifier of the gene family, from the pangenome, correspond to the found context
 3. **Sequence ID**: Identifier of the searched sequence in the pangenome
 4. **Nb Genomes**: Number of genomes where the genomic context is found
+5. **Partition**: Partition of the gene family corresponding to the found context
 
 In **sequence Id**, it is possible to find a NA value. This case, correspond to another gene family found in the context.
 
