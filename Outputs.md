@@ -447,7 +447,7 @@ It is used as such:
 
 `ppanggolin info -p pangenome.h5 --parameters`
 
-# metrics
+# Metrics
 After computing a pangenome, it's interesting to get some metrics about it.
 The `metrics` subcommand allow running and compute some analysis and metrics.
 
