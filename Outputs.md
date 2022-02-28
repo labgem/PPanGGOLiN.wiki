@@ -466,6 +466,7 @@ ppanggolin metrics -p pangenome --genomic_fluidity
 ...
 Genomes fluidity : all=0.026, shell=0.477, cloud=0.045, accessory=0.554
 ```
+*all* correspond to all the family in the pangenome (core and accessory)
 
 ## Module information
 It could be necessary to get more information about the modules. 
