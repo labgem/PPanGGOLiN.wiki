@@ -43,3 +43,4 @@
     * [source](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#source)
     * [phylo](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#phylo)
   * [Info](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#info)
+  * [Metrics](https://github.com/labgem/PPanGGOLiN/wiki/Outputs#Metrics)
