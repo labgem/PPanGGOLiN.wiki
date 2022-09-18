@@ -278,7 +278,7 @@ It will write a .tsv file with 4 columns:
 |border1| Comma-separated list of gene families of the 1st border|
 |border2| Comma-separated list of gene families of the 2nd border|
 
-As there can be some variation in the borders, some spots will have borders and as such multiple lines in this file.
+As there can be some variation in the borders, some spots will have multiple borders and as such multiple lines in this file.
 The sum of the number for each spot_id should be exactly the number of RGPs in the spot.
 
 ## Modules
