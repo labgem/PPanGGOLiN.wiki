@@ -264,6 +264,23 @@ It is written with the following command:
 |max_nb_genes| the longest RGP in number of genes of the spot|
 |min_nb_genes| the shortest RGP in number of genes of the spot|
 
+## Borders
+
+Each spot has at least one set of gene families bordering them. To write the list of gene families bordering a spot, you need to use the following option:
+`ppanggolin write -p pangenome.h5 --borders`
+
+It will write a .tsv file with 4 columns:
+
+|column| description|
+|-------|------------|
+|spot_id| the spot identifier. It is unique in the pangenome|
+|number| the number of RGPs present in the spot that have those bordering genes|
+|border1| Comma-separated list of gene families of the 1st border|
+|border2| Comma-separated list of gene families of the 2nd border|
+
+As there can be some variation in the borders, some spots will have borders and as such multiple lines in this file.
+The sum of the number for each spot_id should be exactly the number of RGPs in the spot.
+
 ## Modules
 ### Functional modules
 This .tsv file lists the modules and the gene families that belong to them. It lists one family per line, and there are multiple line for each module.
