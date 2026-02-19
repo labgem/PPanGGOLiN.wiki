@@ -1,3 +1,7 @@
+📚 The updated documentation for PPanGGOLiN version 2 is now available on Read the Docs. Visit the following link to access the latest documentation and explore the new features: https://ppanggolin.readthedocs.io/
+
+⚠️ **Note:** This [wiki](https://github.com/labgem/PPanGGOLiN/wiki/PPanGGOLiN-Version-1-Documentation) contains the documentation for PPanGGOLiN version 1. Make sure to visit the correct documentation for the version you are using. ⚠️
+
 
 PPanGGOLiN is built as a software suite to analyse groups of genomes potentially belonging to the same taxonomic group (subspecies, species, genus...). It is open source CeCiLL-licensed software implemented in C and python3 and works under Linux and MacOS. It is built to use multiple cores and is able to handle tens of thousands of genomes in a single analysis with (relatively) reasonable CPU and RAM usage.
 
